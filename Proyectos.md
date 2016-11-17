@@ -1,11 +1,38 @@
-### DDC (Disco Dance Club)
+# Disco Dance Club
 
-## Temática
-Se trata de un juego inmersivo en el que creamos a nuestro personaje y nuestro objetivo es ligar en una discoteca. Para ello tenemos distintas aptitudes: Carisma, fuerza, popularidad, inteligencia.
+Full project at Github: https://github.com/Masacre23/DDC
 
-## Mapa
--Disco: Calle, Discoteca, Zona VIP, Baños. 
--Casa: Habitación, Cocina, Salón.
--Trabajo
+Author: Adrián Guevara ALonso
 
-## Gameplay
+Contact: adrianguevaralonso@gmail.com
+
+License: GNU GENERAL PUBLIC LICENSE
+
+#Description
+
+When you start the game you have to create a character, depending on what you choose your character will have some skills or others.
+You have charm, popularity, intelligence and strength. Your character feels lonely and you have to get married in less than 10 days.
+
+Do you have the sex appeal necessary to do that?
+
+# Map
+
+![Jekyll](https://github.com/Masacre23/DDC/blob/master/Sin%20t%C3%ADtulo.png)
+
+#Commands
+
+- look
+- look 'something'
+- go 'name of room'
+- stats
+- inventory
+- take 'name of item'
+- take 'item1' from 'item2'
+- drop 'name of item'
+- put 'item1' on 'item2'
+- talk 'name of person'
+- work
+- drink
+- exercise
+- study
+- sleep
